@@ -1,6 +1,6 @@
 {
   "name": "suiji",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "An in-memory scratchpad for Obsidian.",
   "private": true,
   "scripts": {
@@ -18,5 +18,6 @@
     "obsidian": "1.13.0",
     "typescript": "5.8.3",
     "typescript-eslint": "8.59.3"
-  }
+  },
+  "license": "MIT"
 }
