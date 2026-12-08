@@ -1,0 +1,8 @@
+node_modules/
+main.js
+dist/
+
+.obsidian/
+.env
+.env.*
+data.json

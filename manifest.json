@@ -1,0 +1,9 @@
+{
+  "id": "suiji",
+  "name": "随记",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Open an in-memory scratchpad for temporary notes.",
+  "author": "Junyi",
+  "isDesktopOnly": false
+}

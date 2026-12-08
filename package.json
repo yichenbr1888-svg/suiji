@@ -1,0 +1,22 @@
+{
+  "name": "suiji",
+  "version": "0.1.0",
+  "description": "An in-memory scratchpad for Obsidian.",
+  "private": true,
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs build",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "0.1.0-beta.24",
+    "@ui-sdk/web": "0.1.0-beta.23"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5",
+    "eslint": "9.39.2",
+    "obsidian": "1.13.0",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.59.3"
+  }
+}
